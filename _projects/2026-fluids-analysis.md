@@ -1,23 +1,13 @@
 ---
 layout: project
 title: MAE 3230 Fluid Mechanical Dissection
-description: Class project with...
-technologies: [MATLAB, python]
+description: Class project 
+technologies: 
 image: /assets/images/function-graph.png
 ---
 
 
-As part of a class project, we dissected a Central Pneumatic high speed air sander.
-vane pump...
+As part of a MAE 3230 (Intro to Fluid Mechanics) class project, we dissected a Central Pneumatic high speed air sander. The sander contains a centrifugally loaded vane pump, a positive-displacement pump with excellent wearing properties for long product lifespan. I worked with Laya Gopalakrishnan, Tien Phan, Ash Puri, and Katelyn Fu. I worked on initial teardown of the device and analysis of the product design and mass flow.
 
-
-This is how I solved the problem:
-
-```python
-    some code = 10;
-    plot();
-```
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
-
+Teardown Video: https://www.youtube.com/watch?v=U-ojK7DVXE4&feature=youtu.be
+Dissection Video: https://www.youtube.com/watch?v=zDSlDF2FCWk 
