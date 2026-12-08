@@ -1,6 +1,6 @@
 ---
 layout: project
-title: MAE 3260 Final Group Work: Cardiovascular System
+title: "MAE 3260 Final Group Work: Cardiovascular System"
 description: Class project with Graphs
 technologies: [MATLAB, python]
 image: /assets/images/function-graph.png
